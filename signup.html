@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إنشاء حساب - المدارس الأميرية</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="header-sec">
+        <div class="container">
+
+            <div class="logo">
+                <img src="images/logo.png" alt="شعار المدارس الأميرية">
+            </div>
+
+            <button class="menu-toggle" type="button" aria-label="القائمة" aria-expanded="false">☰</button>
+
+            <nav>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="activities.html">نشاطاتنا</a></li>
+                    <li><a href="index.html#parents">أولياء الأمور</a></li>
+                    <li><a href="index.html#news">الأخبار</a></li>
+                    <li><a href="index.html#who">من نحن</a></li>
+                    <li><a href="index.html#contact">اتصل بنا</a></li>
+                    <li><a href="login.html">تسجيل الدخول</a></li>
+                    <li class="active"><a href="signup.html">إنشاء حساب</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <main class="registration">
+        <section class="registration-container">
+            <h2>إنشاء حساب جديد</h2>
+            <form id="signup-form">
+                <input type="text" name="username" placeholder="اسم المستخدم" required>
+                <input type="email" name="email" placeholder="البريد الإلكتروني" required>
+                <input type="password" name="password" placeholder="كلمة المرور" required>
+                <input type="password" name="confirmpassword" placeholder="تأكيد كلمة المرور" required>
+                <button type="submit">تسجيل</button>
+                <p class="form-msg" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer footer-mini">
+        <p>© 2026 المدارس الأميرية - جميع الحقوق محفوظة</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
